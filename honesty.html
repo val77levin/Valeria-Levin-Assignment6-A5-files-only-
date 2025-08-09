@@ -1,0 +1,180 @@
+<!-- Your Honest page should go here.  Use the following info in your page:
+
+  Honesty Statement
+
+  I declare that my assignment is wholly my own work in accordance with Seneca Academic
+  Policy. No part of this assignment has been copied manually or electronically from any
+  other source (including web sites) except for the information supplied by the WEB222
+  instructors and / or made available in this assignment for my use.
+
+  I also declare that no part of this assignment has been distributed to other students.
+
+  Credits
+
+  Include proper links, citations, references, etc to any material you have used in the site.
+
+  Name: Your Name Here...
+
+  Dated: Date Here...
+
+-->
+<!doctype html>
+<html>
+  <head>
+    <title>Honesty Pledge - Valeria Levin-Reinckens</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale+1.0" />
+  </head>
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Times New Roman', Times, serif;
+        background: #f2f2f2;
+        color: #333;
+        align-items: center;
+    }
+     p {
+        font-size: 1.1rem;
+        color: #444;
+        margin-bottom: 1rem;
+        max-width: 700px;
+        test-align: justify;
+     }
+
+      nav{
+        background-color:#f0f0f0;
+        padding: 0.5rem 1rem;
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        font-family: Arial, sans-serif;
+      }
+
+      nav a{
+        text-decoration: none;
+        color: #1a1a1a;
+        padding: 0.3rem 0.6rem;
+        font-weight: bold;
+        font-size: 1rem;
+        transition: background-color 0.3s ease;
+      }
+
+      nav a:hover {
+        background-color: #add;
+        border-radius: 4px;
+      }
+
+      header {
+        margin-top: 0.5rem;
+        padding: 0 1rem;
+        }
+
+        footer {
+        display: block !important;
+        background: #f0f0f0;
+        padding: 20px;
+        text-align: center;
+    }
+
+  </style>
+
+
+  <body>
+
+      <nav>
+        <a href="index.html"> Home</a>
+        <a href="about.html"> About</a>
+        <a href="honesty.html">Honesty</a>
+    </nav>
+
+    <h2>Honesty Statement</h2>
+    <div>
+      <p>
+      I declare that my assignment is wholly my own work in accordance with
+      Seneca Academic Policy. No part of this assignment has been copied
+      manually or electronically from any other source (including web sites)
+      except for the information supplied by the WEB222 instructors and / or
+      made available in this assignment for my use.
+      </p>
+      <p>
+      I also declare that no part of this assignment has been distributed to
+      other students.
+       </p>
+      <h3>Credits</h3>
+       <p>
+      During my work I was doing addional reading on the following websites:
+<br>
+      <ul>
+        <li>https://www.freecodecamp.org/</li>
+        <li>https://developer.mozilla.org</li>
+        <li>>https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Card</li>
+        <li>https://www.w3schools.com/howto/howto_css_cards.asp</li>
+        <li>https://www.freecodecamp.org/news/learn-css-basics-by-building-a-card-component/</li>
+
+      </ul>
+      </p>
+      <p>
+      During my website creation I had to consult with ChatGPT on several occasions:
+      <br>
+      <br>
+1. I counldn't figure out how to make window scroll on Register Product page when you enter incorrect values
+and need to see error messages. I had manully scroll up every time during testing so it was very annoying.
+this line helped me to fix it: <br> 
+<span style="color:blue;" > window.scrollTo({ top: 0, behavior: 'smooth' });</span>
+<br>
+<br>
+     2. I wated to do researched Dark Grey options for my website:
+     <br>
+      <table>
+        <thead>
+          <tr>
+            <th>Hex</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#2b2b2b</td>
+            <td>Slightly darker than #333</td>
+          </tr>
+          <tr>
+            <td>#1f1f1f</td>
+            <td>Noticeably darker, still not pure black</td>
+          </tr>
+          <tr>
+            <th>#1a1a1a</th>
+            <th>Very close to black, still grey-toned</th>
+          </tr>
+          <tr>
+            <td>#0d0d0d</td>
+            <td>Almost black, but with grey softness</td>
+          </tr>
+          <tr>
+            <td>#000000</td>
+            <td>Black	Full black (not grey)</td>
+          </tr>
+        </tbody>
+      </table>
+<br>
+
+3. Even though my CSS didn't specify a pink background for the errorBox, it was still showing pink because the
+external stylesheet (mvp.css) was applying it. So I had to ask 
+ChatGPT for the solution. The solution was to add background-color directly to my #errorBox style PLUS ensure 
+it's overriding any default by using <span style="color:blue;"> !important</span> This was new to me.
+<br>
+
+ </p>
+      <br />
+      Name:Valeria Levin-Reinckens
+      <br />
+      Dated: 08/08/2025
+    </div>
+    <a href="index.html">Go Home</a>
+
+    <footer>
+            <p>@ 2025 Valeria Levin-Reinckens</p>
+        </footer>
+
+  </body>
+</html>
